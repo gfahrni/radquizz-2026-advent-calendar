@@ -178,7 +178,7 @@ a { color: var(--accent); }
   min-width: 0;
 }
 
-/* The SCCTI logo is navy on white: it sits on a white plate so it stays
+/* The SSCTI logo is navy on white: it sits on a white plate so it stays
    legible on the dark header (a knock-out version would not be the real logo). */
 .scct {
   display: inline-flex;
